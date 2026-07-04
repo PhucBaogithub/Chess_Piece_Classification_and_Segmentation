@@ -67,7 +67,7 @@ Chess-Pieces-Classification-main/
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/PhucBaogithub/Chess_Piece_Classification_and_Segmentation.git
 cd your-repository
 ```
 
